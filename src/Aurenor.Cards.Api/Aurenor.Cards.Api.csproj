@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <Description>HTTP API for the Aurenor cards platform.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+    <!-- Card network notifications are parsed with Json.NET; pinned since the 2021 network integration. -->
+    <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Aurenor.Cards.Domain\Aurenor.Cards.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

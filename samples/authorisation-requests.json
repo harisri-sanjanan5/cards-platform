@@ -1,0 +1,10 @@
+[
+  {"cardToken": "<token from issue>", "amount": 42.50, "currency": "USD", "merchantCategoryCode": "5411",
+   "merchantName": "Halverson Grocers #12", "merchantCountry": "US", "channel": "Pos"},
+  {"cardToken": "<token from issue>", "amount": 600.00, "currency": "USD", "merchantCategoryCode": "6011",
+   "merchantName": "Aurenor ATM 0417", "merchantCountry": "US", "channel": "Atm"},
+  {"cardToken": "<token from issue>", "amount": 25.00, "currency": "USD", "merchantCategoryCode": "7995",
+   "merchantName": "Lucky Lantern Sportsbook", "merchantCountry": "US", "channel": "Ecommerce"},
+  {"cardToken": "<token from issue>", "amount": 89.00, "currency": "EUR", "merchantCategoryCode": "5812",
+   "merchantName": "Brasserie Tamsin", "merchantCountry": "FR", "channel": "Pos"}
+]

@@ -1,0 +1,10 @@
+# Every change needs a human code owner's approval. Agents can open PRs; they cannot approve them.
+*                                              @harisri-sanjanan5
+
+# Authorisation rules, card lifecycle and disputes: cards risk sign-off as well.
+/src/Aurenor.Cards.Domain/                     @harisri-sanjanan5
+# The PAN vault is in PCI DSS scope.
+/src/Aurenor.Cards.Api/Adapters/InMemory.cs    @harisri-sanjanan5
+
+/.github/                                      @harisri-sanjanan5
+/AGENTS.md                                     @harisri-sanjanan5

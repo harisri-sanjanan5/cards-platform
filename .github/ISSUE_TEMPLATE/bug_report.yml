@@ -1,0 +1,33 @@
+name: Bug report
+description: Something in cards-platform behaves incorrectly.
+labels: ["type:bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use synthetic data only. Never paste real account numbers or customer names.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Customer or regulatory impact
+      options:
+        - None
+        - Payment delayed
+        - Payment rejected incorrectly
+        - Card declined incorrectly
+        - Card approved when it should be declined
+        - Cardholder data exposed
+        - Control weakened (sanctions, limits, audit)

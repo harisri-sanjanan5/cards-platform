@@ -1,0 +1,39 @@
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    labels: [dependencies, "area:build"]
+    groups:
+      test-tooling:
+        patterns: ["xunit*", "Microsoft.NET.Test.Sdk", "coverlet*", "Microsoft.AspNetCore.Mvc.Testing"]
+    ignore:
+      # Major versions are planned work: the .NET 10 migration issue covers ASP.NET Core and Swashbuckle majors.
+      - dependency-name: "Microsoft.AspNetCore.*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Swashbuckle.AspNetCore"
+        update-types: ["version-update:semver-major"]
+      # Kept on 12.0.3 on purpose: remediation is tracked in the Json.NET advisory issue (CVE-2024-21907),
+      # which also covers retesting the card network feed.
+      - dependency-name: "Newtonsoft.Json"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    labels: [dependencies, "area:ci"]
+
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly
+    labels: [dependencies, "area:build"]
+    ignore:
+      # Images stay on .NET 8 LTS, matching TargetFramework; moving runtime is the .NET 10 migration issue.
+      - dependency-name: "dotnet/sdk"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "dotnet/aspnet"
+        update-types: ["version-update:semver-major"]
