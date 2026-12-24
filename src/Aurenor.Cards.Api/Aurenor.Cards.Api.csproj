@@ -5,7 +5,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
     <!-- Card network notifications are parsed with Json.NET; pinned since the 2021 network integration. -->
     <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
   </ItemGroup>
