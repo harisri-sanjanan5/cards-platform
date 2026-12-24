@@ -1,0 +1,34 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aurenor.Cards.Domain", "src\Aurenor.Cards.Domain\Aurenor.Cards.Domain.csproj", "{EB88FFE4-C264-429C-9977-AA129FE274AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aurenor.Cards.Api", "src\Aurenor.Cards.Api\Aurenor.Cards.Api.csproj", "{CCEEB7F5-6802-4FC0-BF3E-56E292433E9B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aurenor.Cards.Tests", "tests\Aurenor.Cards.Tests\Aurenor.Cards.Tests.csproj", "{45CDAF71-640D-4F6C-A6E5-F0CC00298B73}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB88FFE4-C264-429C-9977-AA129FE274AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB88FFE4-C264-429C-9977-AA129FE274AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB88FFE4-C264-429C-9977-AA129FE274AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB88FFE4-C264-429C-9977-AA129FE274AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCEEB7F5-6802-4FC0-BF3E-56E292433E9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCEEB7F5-6802-4FC0-BF3E-56E292433E9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCEEB7F5-6802-4FC0-BF3E-56E292433E9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCEEB7F5-6802-4FC0-BF3E-56E292433E9B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45CDAF71-640D-4F6C-A6E5-F0CC00298B73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45CDAF71-640D-4F6C-A6E5-F0CC00298B73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45CDAF71-640D-4F6C-A6E5-F0CC00298B73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45CDAF71-640D-4F6C-A6E5-F0CC00298B73}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
