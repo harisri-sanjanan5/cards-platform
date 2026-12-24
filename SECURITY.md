@@ -21,5 +21,6 @@ Use **Security → Report a vulnerability** on this repository. Do not open a pu
 
 ## Known limitations (tracked as issues)
 
+- Runs on .NET 8, which reached end of support on 10 November 2026; the .NET 10 migration is a planned issue.
 - The demo vault keeps PANs in process memory; production uses an HSM-backed tokenisation service.
 - The API has no authentication; it runs behind the bank's gateway and network interface.
